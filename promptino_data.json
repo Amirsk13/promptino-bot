@@ -3520,27 +3520,29 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "for",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5320,
-      "last_user_message_id": 5320,
+      "last_message_id": 5322,
+      "last_user_message_id": 5322,
       "processed_message_ids": [
         5313,
         5316,
         5318,
-        5320
+        5320,
+        5322
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "a24b99d686",
-      "revision": 5,
+      "stage_token": "d0a9c8aa0b",
+      "revision": 6,
       "mode": "create",
-      "prompt_sent_token": "a24b99d686",
+      "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
       "number": 39,
-      "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی"
+      "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی",
+      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image"
     }
   },
   "settings": {
