@@ -3535,7 +3535,7 @@
       "stage_token": "e51566b612",
       "revision": 3,
       "mode": "create",
-      "prompt_sent_token": null,
+      "prompt_sent_token": "e51566b612",
       "name": "Monochrome Elegance Portrait"
     }
   },
