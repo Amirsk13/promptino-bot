@@ -3520,29 +3520,31 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5322,
-      "last_user_message_id": 5322,
+      "last_message_id": 5325,
+      "last_user_message_id": 5325,
       "processed_message_ids": [
         5313,
         5316,
         5318,
         5320,
-        5322
+        5322,
+        5325
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "2df9006c25",
-      "revision": 7,
+      "stage_token": "a8eded2244",
+      "revision": 8,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
       "number": 39,
       "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی",
-      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image"
+      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image",
+      "pending_label": "ChatGPT"
     }
   },
   "settings": {
