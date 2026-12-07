@@ -3520,25 +3520,27 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "suitable",
+      "step": "for",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5307,
-      "last_user_message_id": 5307,
+      "last_message_id": 5309,
+      "last_user_message_id": 5309,
       "processed_message_ids": [
         5302,
         5305,
-        5307
+        5307,
+        5309
       ],
       "flow_id": "1914cc1626cc",
-      "stage_token": "8fd966857e",
-      "revision": 4,
+      "stage_token": "3d3f01ff3b",
+      "revision": 5,
       "mode": "create",
-      "prompt_sent_token": "8fd966857e",
+      "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
-      "number": 39
+      "number": 39,
+      "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی؛ در دو نسخه دخترانه و پسرانه با مدل ایرانی."
     }
   },
   "settings": {
