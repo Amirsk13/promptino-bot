@@ -3520,7 +3520,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "buttons",
+      "step": "button_label",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
@@ -3535,8 +3535,8 @@
         5322
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "d0a9c8aa0b",
-      "revision": 6,
+      "stage_token": "2df9006c25",
+      "revision": 7,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
