@@ -3520,21 +3520,23 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "name",
+      "step": "number",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5313,
-      "last_user_message_id": 5313,
+      "last_message_id": 5316,
+      "last_user_message_id": 5316,
       "processed_message_ids": [
-        5313
+        5313,
+        5316
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "d46da622c0",
-      "revision": 2,
+      "stage_token": "e51566b612",
+      "revision": 3,
       "mode": "create",
-      "prompt_sent_token": null
+      "prompt_sent_token": null,
+      "name": "Monochrome Elegance Portrait"
     }
   },
   "settings": {
