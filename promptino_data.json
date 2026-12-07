@@ -3520,25 +3520,27 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "suitable",
+      "step": "for",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5318,
-      "last_user_message_id": 5318,
+      "last_message_id": 5320,
+      "last_user_message_id": 5320,
       "processed_message_ids": [
         5313,
         5316,
-        5318
+        5318,
+        5320
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "f82d73ea41",
-      "revision": 4,
+      "stage_token": "a24b99d686",
+      "revision": 5,
       "mode": "create",
-      "prompt_sent_token": "f82d73ea41",
+      "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
-      "number": 39
+      "number": 39,
+      "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی"
     }
   },
   "settings": {
