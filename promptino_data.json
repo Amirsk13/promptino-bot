@@ -3520,7 +3520,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
@@ -3536,8 +3536,8 @@
           "prompt": "Use the uploaded photograph as a strict image-to-image reference. Create a highly realistic black-and-white close-up portrait of a young adult Iranian woman.\n\nPreserve the original composition and visual geometry.\n\nSUBJECT:\nYoung adult Iranian woman with an elegant oval face, defined natural cheekbones, dark eyes, thick eyebrows, long eyelashes, a delicate nose, and full natural lips. Calm, confident expression with direct eye contact.\n\nHAIR:\nDark, voluminous hair loosely gathered backward, with natural loose strands framing the forehead, cheeks, and neck.\n\nGLASSES:\nOversized transparent rectangular eyeglasses with clear lenses and subtle transparent frames. Preserve their proportions, position, and distinctive appearance.\n\nPOSE:\nOne arm raised and bent above the head, extending diagonally toward the upper-left corner. A delicate silver chain bracelet is visible on the raised wrist. Keep the exact arm position, shoulder angle, head tilt, facial direction, and gaze. No mirroring.\n\nACCESSORIES:\nSmall silver stud earrings and a delicate wrist bracelet.\n\nFRAMING:\nSquare 1:1 image, tight beauty close-up. Face, neck, partial shoulders, and raised arm visible. Face occupies most of the frame. Slight three-quarter angle, eyes directed toward the camera.\n\nLIGHTING:\nSoft directional studio lighting, realistic facial highlights and gentle shadows. Pure grayscale monochrome, rich dark hair, luminous skin tones, and balanced contrast.\n\nSTYLE:\nPhotorealistic editorial beauty photography, detailed skin texture, sharp eyes, natural eyelashes, realistic hair strands, refined monochrome tonality.\n\nIMPORTANT:\nDo not change the pose, glasses, framing, arm position, or lighting. Do not introduce additional objects or background details. The result must closely resemble the original photograph, with only the subject represented as a young Iranian woman."
         }
       ],
-      "last_message_id": 5332,
-      "last_user_message_id": 5332,
+      "last_message_id": 5335,
+      "last_user_message_id": 5335,
       "processed_message_ids": [
         5313,
         5316,
@@ -3547,17 +3547,19 @@
         5325,
         5327,
         5330,
-        5332
+        5332,
+        5335
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "5f3ac2cab2",
-      "revision": 13,
+      "stage_token": "cfdf1ec3cb",
+      "revision": 14,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
       "number": 39,
       "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی",
-      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image"
+      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image",
+      "pending_label": "Nano Banana Pro"
     }
   },
   "settings": {
