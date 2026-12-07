@@ -3521,15 +3521,21 @@
     "676953423": {
       "type": "post",
       "step": "photos",
-      "photos": [],
+      "photos": [
+        "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
+      ],
       "buttons": [],
-      "last_message_id": null,
-      "last_user_message_id": 0,
-      "processed_message_ids": [],
+      "last_message_id": 5302,
+      "last_user_message_id": 5302,
+      "processed_message_ids": [
+        5302
+      ],
       "flow_id": "1914cc1626cc",
       "stage_token": "147268ce21",
-      "revision": 0,
-      "mode": "create"
+      "revision": 1,
+      "mode": "create",
+      "last_input_fingerprint": "|AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E",
+      "last_input_at": 2388859.783705641
     }
   },
   "settings": {
