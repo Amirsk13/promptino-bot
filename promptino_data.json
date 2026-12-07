@@ -3520,7 +3520,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIUtmsWv3AiaGn34lsSfUz_AAGfeW6JHQACbRJrG8qnsVDHjy7uNs4fOwEAAwIAA3kAAz0E"
       ],
@@ -3531,8 +3531,8 @@
           "prompt": "Use the uploaded image as the primary visual reference. Recreate the same black-and-white close-up portrait featuring a beautiful young adult Iranian woman. Preserve the original facial composition, pose, camera angle, hairstyle, glasses, lighting, and artistic atmosphere.\n\nSUBJECT:\nA young adult Iranian woman with an elegant oval face, naturally defined cheekbones, dark expressive eyes, thick well-shaped eyebrows, long eyelashes, a delicate nose, and naturally full lips. Realistic facial proportions and authentic skin texture. Her expression is calm, confident, and slightly mysterious.\n\nHAIR:\nLong, naturally dark hair styled loosely and swept backward into a casual updo, with several delicate strands falling naturally around the face, temples, and neck. Preserve the original hair volume and texture.\n\nGLASSES:\nLarge oversized transparent rectangular eyeglasses with clear lenses, a subtle transparent frame, and visible delicate details around the hinges. The glasses are a major visual feature and must remain prominent.\n\nPOSE — CRITICAL:\nOne arm is raised and bent above the head, extending diagonally toward the upper-left corner of the frame. The forearm creates a diagonal visual line along the upper portion of the composition. A delicate silver chain bracelet with small decorative details is visible on the raised wrist. Preserve the original arm position, shoulder angle, head tilt, and facial orientation. Do not mirror the image.\n\nACCESSORIES:\nSmall elegant silver stud earrings and a delicate bracelet on the raised wrist. Keep accessories minimal and close to the reference.\n\nCAMERA AND FRAMING:\nSquare 1:1 aspect ratio. Tight close-up portrait, framing the face, neck, upper shoulders, and raised arm. The face occupies most of the frame. Slight three-quarter facial angle, eyes looking toward the camera. Preserve the original facial scale, head placement, and arm positioning. Do not turn this into a full-body or medium shot.\n\nLIGHTING AND COLOR:\nPure black-and-white monochrome photography. Soft directional studio lighting creates delicate highlights on the forehead, nose, cheeks, glasses, and lips, with gentle shadows defining the facial structure. Preserve rich dark hair, luminous skin highlights, smooth grayscale transitions, and natural contrast.\n\nPHOTOGRAPHIC STYLE:\nHigh-end editorial beauty photography, photorealistic facial details, sharp eyes, realistic eyelashes, natural skin pores, detailed hair strands, subtle tonal contrast, and elegant monochrome aesthetics.\n\nFINAL PRIORITY:\nRecreate the reference photograph as closely as possible. Preserve the raised-arm pose, transparent oversized glasses, loose dark hairstyle, facial orientation, jewelry, tight framing, and grayscale lighting. The result must look like a professionally photographed Iranian female portrait, not an illustration or artificial beauty-filter image."
         }
       ],
-      "last_message_id": 5327,
-      "last_user_message_id": 5327,
+      "last_message_id": 5330,
+      "last_user_message_id": 5330,
       "processed_message_ids": [
         5313,
         5316,
@@ -3540,17 +3540,19 @@
         5320,
         5322,
         5325,
-        5327
+        5327,
+        5330
       ],
       "flow_id": "417505867c5c",
-      "stage_token": "7fd9ddd549",
-      "revision": 10,
+      "stage_token": "6a6b1b5b11",
+      "revision": 11,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Monochrome Elegance Portrait",
       "number": 39,
       "suitable": "بازسازی پرتره سیاه‌وسفید کلوزآپ با حفظ ژست دست بالای سر، عینک شفاف، حالت چهره، مدل مو و نورپردازی استودیویی",
-      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image"
+      "for_what": "ساخت عکس پروفایل خاص و حرفه‌ای\nتولید پرتره سیاه‌وسفید هنری\nبازسازی عکس با حفظ ژست و ترکیب‌بندی\nتولید تصاویر فشن و ادیتوریال\nساخت تصاویر واقع‌گرایانه برای شبکه‌های اجتماعی\nاستفاده در ابزارهای Image-to-Image",
+      "pending_label": "Gemini"
     }
   },
   "settings": {
