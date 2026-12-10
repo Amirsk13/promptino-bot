@@ -3555,31 +3555,33 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5352,
-      "last_user_message_id": 5352,
+      "last_message_id": 5355,
+      "last_user_message_id": 5355,
       "processed_message_ids": [
         5341,
         5343,
         5346,
         5348,
         5350,
-        5352
+        5352,
+        5355
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "8d7c82b819",
-      "revision": 8,
+      "stage_token": "906a1cb33f",
+      "revision": 9,
       "mode": "create",
-      "prompt_sent_token": null,
+      "prompt_sent_token": "906a1cb33f",
       "name": "Dark Porthole Dreams",
       "number": 40,
       "suitable": "ساخت عکس پروفایل\nپرتره سیاه‌وسفید سینمایی\nعکاسی فشن و ادیتوریال\nبازسازی تصاویر با هوش مصنوعی\nساخت نسخه دخترانه و پسرانه\nتولید تصاویر هنری برای اینستاگرام\nاستفاده در ابزارهای Image-to-Image",
-      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد."
+      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد.",
+      "pending_label": "ChatGPT-Girl"
     }
   },
   "settings": {
