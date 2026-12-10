@@ -3555,7 +3555,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_prompt",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
@@ -3575,10 +3575,15 @@
           "key": "gemini_girl",
           "label": "Gemini-Girl",
           "prompt": "Use the uploaded reference photograph as a strict image-to-image reference. Recreate the same black-and-white cinematic portrait with a young adult Iranian woman.\n\nSUBJECT:\nYoung Iranian woman with dark hair in a loose messy bun, natural loose strands, transparent eyeglasses, realistic facial features, and a thoughtful expression.\n\nPOSE LOCK:\nShe sits inside a large circular porthole window.\nOne knee is raised and bent.\nHer right elbow must visibly rest directly on top of the raised knee, supporting her head naturally with her right hand.\nHer left hand rests on her abdomen.\nTurn her upper body approximately 10 degrees toward the camera for a natural three-quarter pose.\nMaintain realistic body mechanics and physical contact between elbow and knee.\n\nOUTFIT:\nDark oversized plaid shirt, light plain T-shirt, loose dark jeans, and black skate sneakers with light soles and laces.\n\nBACKGROUND:\nLarge circular window with a thick rounded frame. Dense trees and foliage outside. Preserve the original circular architectural composition.\n\nCAMERA:\nSquare 1:1, medium-wide seated portrait, entire seated posture and footwear visible. Preserve the original camera distance and perspective.\n\nLIGHTING:\nMonochrome black-and-white, approximately 10–15% darker exposure, deep cinematic shadows, soft window lighting, subtle highlights, and gentle vignetting.\n\nSTYLE:\nHighly photorealistic cinematic editorial photography, realistic skin and fabric texture, natural anatomy, detailed foliage, and subtle film grain.\n\nIMPORTANT:\nDo not allow the elbow to float away from the knee. The right elbow must physically touch and rest on the raised knee. Keep the other hand on the abdomen. No pose mirroring, no unnecessary accessories, and no changes to the circular window."
+        },
+        {
+          "key": "gemini_boy",
+          "label": "Gemini-Boy",
+          "prompt": "Use the uploaded reference photograph as a strict image-to-image reference. Recreate the same black-and-white cinematic portrait with a young adult Iranian man.\n\nSUBJECT:\nYoung Iranian man with thick naturally dark wavy hair, a casual textured hairstyle, transparent rectangular glasses, realistic masculine facial proportions, and a calm thoughtful expression.\n\nPOSE LOCK:\nHe sits sideways inside the circular porthole window.\nOne knee is bent and raised.\nHis right elbow rests directly on the raised knee, physically supporting his head with his right hand.\nHis left hand rests naturally on his abdomen.\nRotate the upper body approximately 10 degrees toward the camera while maintaining a relaxed three-quarter profile.\nThe elbow-knee connection must be anatomically accurate and clearly visible.\n\nOUTFIT:\nDark plaid oversized shirt, plain light T-shirt, loose dark charcoal jeans, and black skate sneakers with light soles. A simple black wristwatch is allowed. No earrings, bracelets, necklaces, or feminine accessories.\n\nENVIRONMENT:\nLarge circular window with a thick rounded architectural frame. Dense trees and foliage outside. Maintain the original scene and spatial relationships.\n\nCAMERA:\nSquare 1:1 composition, medium-wide seated portrait. Show the entire seated pose, raised knee, shoes, and circular window. Preserve the original camera distance and framing.\n\nLIGHTING:\nDark monochrome photography, approximately 10–15% reduced exposure, soft natural window light, deep shadows, subtle facial highlights, and cinematic vignetting.\n\nSTYLE:\nPhotorealistic masculine editorial photography, realistic anatomy, natural skin texture, detailed hair, realistic fabric folds, and subtle film grain.\n\nIMPORTANT:\nThe right elbow must visibly rest on the raised knee, and the left hand must remain on the abdomen. Preserve the original circular window and dark cinematic atmosphere. Avoid artificial poses and feminine accessories."
         }
       ],
-      "last_message_id": 5370,
-      "last_user_message_id": 5370,
+      "last_message_id": 5372,
+      "last_user_message_id": 5372,
       "processed_message_ids": [
         5341,
         5343,
@@ -3592,18 +3597,18 @@
         5362,
         5365,
         5367,
-        5370
+        5370,
+        5372
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "41cd7ab041",
-      "revision": 18,
+      "stage_token": "5022178ad9",
+      "revision": 19,
       "mode": "create",
-      "prompt_sent_token": "41cd7ab041",
+      "prompt_sent_token": null,
       "name": "Dark Porthole Dreams",
       "number": 40,
       "suitable": "ساخت عکس پروفایل\nپرتره سیاه‌وسفید سینمایی\nعکاسی فشن و ادیتوریال\nبازسازی تصاویر با هوش مصنوعی\nساخت نسخه دخترانه و پسرانه\nتولید تصاویر هنری برای اینستاگرام\nاستفاده در ابزارهای Image-to-Image",
-      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد.",
-      "pending_label": "Gemini-Boy"
+      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد."
     }
   },
   "settings": {
