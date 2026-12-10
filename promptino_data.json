@@ -3555,7 +3555,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "photos",
+      "step": "name",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
@@ -3568,11 +3568,10 @@
         5343
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "23e2c59fcd",
-      "revision": 2,
+      "stage_token": "dfa784383c",
+      "revision": 3,
       "mode": "create",
-      "last_input_fingerprint": "|AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E",
-      "last_input_at": 21491073.19067966
+      "prompt_sent_token": null
     }
   },
   "settings": {
