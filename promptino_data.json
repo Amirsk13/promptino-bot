@@ -3555,14 +3555,20 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_prompt",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
       ],
-      "buttons": [],
-      "last_message_id": 5355,
-      "last_user_message_id": 5355,
+      "buttons": [
+        {
+          "key": "chatgpt_girl",
+          "label": "ChatGPT-Girl",
+          "prompt": "Use the uploaded reference image as the primary visual reference. Recreate the same cinematic black-and-white photograph featuring a young adult Iranian woman. Preserve the original circular window, seated pose, camera perspective, environment, clothing style, and moody atmosphere.\n\nSUBJECT:\nA young adult Iranian woman with naturally dark hair styled in a loose messy bun, several loose strands framing her face, realistic facial proportions, and a calm, thoughtful expression. She wears subtle transparent eyeglasses.\n\nPOSE — CRITICAL:\nThe woman is sitting sideways inside a large circular porthole-style window seat.\nOne leg is bent and raised, with the knee positioned prominently in front of her torso.\nHer right elbow must physically rest on the raised knee, creating believable weight support and natural body mechanics. Her right hand gently supports the side of her head.\nHer left hand rests naturally on her abdomen.\nRotate her upper body approximately 10 degrees toward the camera while maintaining a relaxed three-quarter profile.\nEnsure the elbow visibly touches the knee. No floating arms or unnatural gaps between body parts.\n\nCLOTHING:\nAn oversized dark plaid flannel shirt worn open over a simple light-colored T-shirt, loose dark jeans, and classic black skate-style sneakers with light-colored soles and laces. Natural fabric folds and realistic clothing proportions.\n\nENVIRONMENT:\nA large circular architectural porthole window dominates the composition. The woman sits within its deep rounded interior frame. Outside the window, dense trees and foliage are visible. Preserve the natural outdoor scenery and circular window structure.\n\nCAMERA AND COMPOSITION:\nSquare 1:1 aspect ratio. Medium-wide environmental portrait showing the entire seated pose, bent legs, shoes, upper body, and circular window. Slightly low-to-eye-level perspective. Keep the circular window centered and dominant. Do not crop the shoes or enlarge the subject excessively.\n\nLIGHTING AND ATMOSPHERE:\nBlack-and-white monochrome photography. Darken the overall environment approximately 10–15% compared with a normally exposed monochrome image. Deep cinematic shadows, soft natural window light illuminating the face and parts of the body, controlled highlights, and subtle vignetting. Maintain visible detail in dark clothing and the circular frame.\n\nPHOTOGRAPHIC STYLE:\nPhotorealistic cinematic editorial photography, natural skin texture, realistic anatomy, authentic fabric details, subtle film grain, moderate depth of field, and atmospheric contrast.\n\nPRIORITY:\nAccurate physical contact between the right elbow and raised knee, left hand resting on the abdomen, natural seated anatomy, and preservation of the original circular window composition."
+        }
+      ],
+      "last_message_id": 5357,
+      "last_user_message_id": 5357,
       "processed_message_ids": [
         5341,
         5343,
@@ -3570,18 +3576,18 @@
         5348,
         5350,
         5352,
-        5355
+        5355,
+        5357
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "906a1cb33f",
-      "revision": 9,
+      "stage_token": "60ffd4e77f",
+      "revision": 10,
       "mode": "create",
-      "prompt_sent_token": "906a1cb33f",
+      "prompt_sent_token": null,
       "name": "Dark Porthole Dreams",
       "number": 40,
       "suitable": "ساخت عکس پروفایل\nپرتره سیاه‌وسفید سینمایی\nعکاسی فشن و ادیتوریال\nبازسازی تصاویر با هوش مصنوعی\nساخت نسخه دخترانه و پسرانه\nتولید تصاویر هنری برای اینستاگرام\nاستفاده در ابزارهای Image-to-Image",
-      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد.",
-      "pending_label": "ChatGPT-Girl"
+      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد."
     }
   },
   "settings": {
