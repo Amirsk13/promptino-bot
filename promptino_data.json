@@ -3609,28 +3609,7 @@
   },
   "active_order_states": {},
   "active_admin_states": {},
-  "active_post_states": {
-    "676953423": {
-      "type": "post",
-      "step": "name",
-      "photos": [
-        "AgACAgQAAxkBAAIVCmsacDvk_QK8YuHfcw-AFbZWV7u0AAKEEWsb3EvRUK_ope6nb5DxAQADAgADeQADPQQ",
-        "AgACAgQAAxkBAAIVDGsacEjTE-nLa3UeRkhZFt_PZODfAAKFEWsb3EvRUEc5eauRMn5GAQADAgADeQADPQQ"
-      ],
-      "buttons": [],
-      "last_message_id": 5388,
-      "last_user_message_id": 5388,
-      "processed_message_ids": [
-        5386,
-        5388
-      ],
-      "flow_id": "ba7a4e3a7123",
-      "stage_token": "c22225f181",
-      "revision": 3,
-      "mode": "create",
-      "prompt_sent_token": null
-    }
-  },
+  "active_post_states": {},
   "settings": {
     "notifications": {
       "new_order": true,
