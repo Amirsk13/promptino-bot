@@ -3555,25 +3555,27 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "number",
+      "step": "suitable",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
       ],
       "buttons": [],
-      "last_message_id": 5346,
-      "last_user_message_id": 5346,
+      "last_message_id": 5348,
+      "last_user_message_id": 5348,
       "processed_message_ids": [
         5341,
         5343,
-        5346
+        5346,
+        5348
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "44e051668f",
-      "revision": 4,
+      "stage_token": "191a0bd5f8",
+      "revision": 5,
       "mode": "create",
-      "prompt_sent_token": "44e051668f",
-      "name": "Dark Porthole Dreams"
+      "prompt_sent_token": null,
+      "name": "Dark Porthole Dreams",
+      "number": 40
     }
   },
   "settings": {
