@@ -3573,7 +3573,7 @@
       "stage_token": "191a0bd5f8",
       "revision": 5,
       "mode": "create",
-      "prompt_sent_token": null,
+      "prompt_sent_token": "191a0bd5f8",
       "name": "Dark Porthole Dreams",
       "number": 40
     }
