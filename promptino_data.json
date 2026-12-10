@@ -3555,7 +3555,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_prompt",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIU3WsaZvcjkNwIFLSWLglpLT6tDen_AAJOEWsb3EvRUCSYluFpwECWAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIU32saZxiyxrwpWJGlY6W4aB0AAVt-GAACTxFrG9xL0VDTg2t0LjphUAEAAwIAA3kAAz0E"
@@ -3580,10 +3580,15 @@
           "key": "gemini_boy",
           "label": "Gemini-Boy",
           "prompt": "Use the uploaded reference photograph as a strict image-to-image reference. Recreate the same black-and-white cinematic portrait with a young adult Iranian man.\n\nSUBJECT:\nYoung Iranian man with thick naturally dark wavy hair, a casual textured hairstyle, transparent rectangular glasses, realistic masculine facial proportions, and a calm thoughtful expression.\n\nPOSE LOCK:\nHe sits sideways inside the circular porthole window.\nOne knee is bent and raised.\nHis right elbow rests directly on the raised knee, physically supporting his head with his right hand.\nHis left hand rests naturally on his abdomen.\nRotate the upper body approximately 10 degrees toward the camera while maintaining a relaxed three-quarter profile.\nThe elbow-knee connection must be anatomically accurate and clearly visible.\n\nOUTFIT:\nDark plaid oversized shirt, plain light T-shirt, loose dark charcoal jeans, and black skate sneakers with light soles. A simple black wristwatch is allowed. No earrings, bracelets, necklaces, or feminine accessories.\n\nENVIRONMENT:\nLarge circular window with a thick rounded architectural frame. Dense trees and foliage outside. Maintain the original scene and spatial relationships.\n\nCAMERA:\nSquare 1:1 composition, medium-wide seated portrait. Show the entire seated pose, raised knee, shoes, and circular window. Preserve the original camera distance and framing.\n\nLIGHTING:\nDark monochrome photography, approximately 10–15% reduced exposure, soft natural window light, deep shadows, subtle facial highlights, and cinematic vignetting.\n\nSTYLE:\nPhotorealistic masculine editorial photography, realistic anatomy, natural skin texture, detailed hair, realistic fabric folds, and subtle film grain.\n\nIMPORTANT:\nThe right elbow must visibly rest on the raised knee, and the left hand must remain on the abdomen. Preserve the original circular window and dark cinematic atmosphere. Avoid artificial poses and feminine accessories."
+        },
+        {
+          "key": "nano_banana_pro_girl",
+          "label": "Nano Banana Pro-Girl",
+          "prompt": "REFERENCE-LOCKED IMAGE RECREATION — IRANIAN GIRL\n\nUse the uploaded photograph as the exact visual reference. Recreate the same cinematic black-and-white photograph with a young adult Iranian woman.\n\nIDENTITY:\nYoung Iranian woman, naturally dark hair in a loose messy bun, several loose strands framing the face, transparent eyeglasses, natural facial proportions, and a relaxed thoughtful expression.\n\nPOSE — HIGHEST PRIORITY:\nThe woman is seated inside a large circular porthole window.\nOne leg is bent and raised.\nHer RIGHT ELBOW must make clear physical contact with the top of her raised knee and rest naturally on it.\nHer RIGHT HAND gently supports the side of her head.\nHer LEFT HAND rests on her abdomen.\nRotate the upper torso approximately 10 degrees toward the camera.\nKeep the pose physically realistic, with natural shoulder alignment and believable body weight distribution.\nDo not leave any visible gap between the supporting elbow and knee.\n\nCLOTHING:\nDark oversized plaid shirt, plain light T-shirt, loose dark jeans, black skate sneakers with light soles and laces.\n\nENVIRONMENT:\nMassive circular window frame, dense outdoor trees, natural foliage, and dark interior surroundings. Preserve the original circular geometry.\n\nCAMERA:\nSquare 1:1. Medium-wide environmental portrait. Show the full seated position, bent legs, shoes, and window frame. Preserve original camera distance and perspective.\n\nLIGHT:\nBlack-and-white monochrome, 10–15% darker overall exposure, cinematic shadows, soft natural window light, detailed grayscale tones, and subtle vignette.\n\nQUALITY:\nPhotorealistic editorial portrait, accurate anatomy, natural hand and elbow positioning, detailed hair, realistic clothing folds, and subtle film grain.\n\nSTRICT RULE:\nDo not change the main composition. The right elbow must rest on the raised knee, the left hand must be on the abdomen, and the upper body must be slightly turned toward the camera."
         }
       ],
-      "last_message_id": 5375,
-      "last_user_message_id": 5375,
+      "last_message_id": 5377,
+      "last_user_message_id": 5377,
       "processed_message_ids": [
         5341,
         5343,
@@ -3599,18 +3604,18 @@
         5367,
         5370,
         5372,
-        5375
+        5375,
+        5377
       ],
       "flow_id": "bea59d3178ae",
-      "stage_token": "fa5055f00f",
-      "revision": 21,
+      "stage_token": "ed971ee41d",
+      "revision": 22,
       "mode": "create",
-      "prompt_sent_token": "fa5055f00f",
+      "prompt_sent_token": null,
       "name": "Dark Porthole Dreams",
       "number": 40,
       "suitable": "ساخت عکس پروفایل\nپرتره سیاه‌وسفید سینمایی\nعکاسی فشن و ادیتوریال\nبازسازی تصاویر با هوش مصنوعی\nساخت نسخه دخترانه و پسرانه\nتولید تصاویر هنری برای اینستاگرام\nاستفاده در ابزارهای Image-to-Image",
-      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد.",
-      "pending_label": "Nano Banana Pro-Girl"
+      "for_what": "پرتره هنری سیاه‌وسفید، عکاسی سینمایی، عکس پروفایل و بازسازی تصاویر دخترانه و پسرانه با ژست نشسته در پنجره گرد."
     }
   },
   "settings": {
