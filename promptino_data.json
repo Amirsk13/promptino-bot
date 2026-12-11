@@ -3614,20 +3614,22 @@
       "type": "post",
       "step": "photos",
       "photos": [
-        "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ"
+        "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
+        "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
       ],
       "buttons": [],
-      "last_message_id": 5393,
-      "last_user_message_id": 5393,
+      "last_message_id": 5395,
+      "last_user_message_id": 5395,
       "processed_message_ids": [
-        5393
+        5393,
+        5395
       ],
       "flow_id": "791be2976a52",
       "stage_token": "35f11444bf",
-      "revision": 1,
+      "revision": 2,
       "mode": "create",
-      "last_input_fingerprint": "|AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
-      "last_input_at": 4080.983138111
+      "last_input_fingerprint": "|AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ",
+      "last_input_at": 4086.56889807
     }
   },
   "settings": {
