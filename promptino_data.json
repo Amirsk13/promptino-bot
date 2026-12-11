@@ -3612,7 +3612,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "buttons",
+      "step": "button_label",
       "photos": [
         "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
@@ -3651,8 +3651,8 @@
         5419
       ],
       "flow_id": "791be2976a52",
-      "stage_token": "418283ebd5",
-      "revision": 16,
+      "stage_token": "b027cf1adc",
+      "revision": 17,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Autumn Noir Elegance",
