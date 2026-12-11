@@ -3669,21 +3669,23 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "name",
+      "step": "number",
       "photos": [
         "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
       ],
       "buttons": [],
-      "last_message_id": 5438,
-      "last_user_message_id": 5438,
+      "last_message_id": 5441,
+      "last_user_message_id": 5441,
       "processed_message_ids": [
-        5438
+        5438,
+        5441
       ],
       "flow_id": "c69ce5937c43",
-      "stage_token": "510fa34738",
-      "revision": 2,
+      "stage_token": "0bb599b248",
+      "revision": 3,
       "mode": "create",
-      "prompt_sent_token": null
+      "prompt_sent_token": null,
+      "name": "Purple Princess Night"
     }
   },
   "settings": {
