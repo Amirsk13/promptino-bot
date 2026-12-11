@@ -3669,7 +3669,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "buttons",
+      "step": "button_label",
       "photos": [
         "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
       ],
@@ -3684,8 +3684,8 @@
         5447
       ],
       "flow_id": "c69ce5937c43",
-      "stage_token": "de9d4d8051",
-      "revision": 6,
+      "stage_token": "71344ed933",
+      "revision": 7,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Purple Princess Night",
