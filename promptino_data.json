@@ -3630,7 +3630,7 @@
       "stage_token": "d27c24b166",
       "revision": 5,
       "mode": "create",
-      "prompt_sent_token": null,
+      "prompt_sent_token": "d27c24b166",
       "name": "Autumn Noir Elegance",
       "number": 41
     }
