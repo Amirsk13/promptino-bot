@@ -3612,7 +3612,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_prompt",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
@@ -3622,10 +3622,15 @@
           "key": "chatgpt_girl",
           "label": "ChatGPT-Girl",
           "prompt": "Use the uploaded reference image as the primary visual reference. Recreate the same photograph featuring a young adult Iranian woman, preserving the original composition, pose, camera perspective, autumn forest environment, outfit style, and natural lighting.\n\nSUBJECT:\nA beautiful young adult Iranian woman with naturally elegant facial features, expressive dark eyes, defined eyebrows, and realistic skin texture. Long, voluminous blonde-highlighted hair with dark roots, styled in loose cascading waves over both shoulders. Natural makeup and a confident, slightly serious expression.\n\nOUTFIT:\nA black baker-boy style cap with a short curved brim, fitted black long-sleeved high-neck top, loose black wide-leg trousers, and black chunky ankle boots. Minimal gold bracelets and a delicate gold wrist accessory.\n\nPOSE — STRICT REFERENCE MATCH:\nThe woman stands leaning against the large tree trunk on the left side of the composition. One hand rests inside the front pocket of her trousers. Her other hand gently touches the brim of her black cap. Her torso leans naturally against the tree, with one leg straight and the other bent and crossed casually in front. Preserve the original body direction, shoulder position, hand placement, leg crossing, head angle, and facial expression. Do not mirror the image.\n\nENVIRONMENT:\nAn autumn woodland with two prominent tree trunks framing the subject. A thick textured tree trunk stands directly behind her on the left, while another large, softly blurred tree trunk occupies the right foreground. The background contains golden yellow foliage, autumn branches, and scattered dry brown, yellow, and orange leaves covering the ground.\n\nCAMERA AND COMPOSITION:\nSquare 1:1 aspect ratio. Full-body environmental fashion portrait. The entire subject, including her boots, must remain visible. Eye-level camera, moderate shooting distance, approximately 50mm equivalent lens. Preserve the original subject size, tree positions, foreground obstruction, and surrounding forest environment.\n\nLIGHTING AND COLORS:\nSoft natural autumn daylight, balanced exposure, gentle shadows, golden foliage, earthy brown tree bark, and a predominantly black outfit. Natural skin tones and realistic colors without excessive saturation.\n\nPHOTOGRAPHIC STYLE:\nHigh-end photorealistic autumn fashion photography, realistic hair strands, natural skin texture, detailed tree bark, authentic fabric folds, and moderate depth of field.\n\nFINAL PRIORITY:\nRecreate the original photograph as closely as possible. Preserve the exact standing pose, hand positions, crossed legs, black outfit, cap, tree arrangement, autumn foliage, and camera perspective. Only use a young adult Iranian female model. Avoid unnecessary accessories, artificial beauty filters, and changes to the environment."
+        },
+        {
+          "key": "chatgpt_boy",
+          "label": "ChatGPT-Boy",
+          "prompt": "Use the uploaded reference image as the primary visual reference. Recreate the same photograph featuring a young adult Iranian man while preserving the original composition, pose, camera perspective, autumn forest environment, and minimalist black fashion aesthetic.\n\nSUBJECT:\nA handsome young adult Iranian man with naturally masculine facial features, defined but realistic jawline, dark expressive eyes, thick eyebrows, and natural skin texture. Thick dark hair, slightly wavy and naturally textured, partially visible beneath his cap. Clean-shaven or with very subtle natural stubble.\n\nOUTFIT:\nA black minimalist baseball cap with a curved brim, fitted black long-sleeved high-neck sweater, loose black straight-leg trousers, and black chunky sneakers or ankle boots. A simple black wristwatch is acceptable. No earrings, bracelets, necklaces, or feminine accessories.\n\nPOSE — STRICT REFERENCE MATCH:\nThe man leans naturally against the large tree trunk on the left side of the composition. One hand rests inside the front pocket of his trousers. His other hand gently touches the brim of his black cap. His torso leans against the tree, with one leg straight and the other bent and crossed casually in front. Preserve the original body direction, shoulder angles, hand positions, leg crossing, head angle, and relaxed confident expression. Do not mirror the image.\n\nENVIRONMENT:\nAn autumn forest with two prominent tree trunks framing the subject. A large textured tree trunk stands directly behind him on the left, while another thick tree trunk occupies the right foreground, slightly out of focus. Golden yellow foliage, autumn branches, and dry brown, yellow, and orange leaves cover the ground.\n\nCAMERA AND COMPOSITION:\nSquare 1:1 aspect ratio. Full-body environmental portrait with the entire figure and footwear visible. Eye-level camera, moderate shooting distance, approximately 50mm equivalent lens. Preserve the original subject-to-frame ratio, tree placement, foreground obstruction, and forest depth.\n\nLIGHTING AND COLORS:\nSoft natural autumn daylight, gentle realistic shadows, golden foliage, earthy brown bark, and deep black clothing. Natural skin tones and balanced contrast.\n\nPHOTOGRAPHIC STYLE:\nPhotorealistic masculine autumn fashion photography, realistic anatomy, natural hands, detailed fabric textures, authentic tree bark, and moderate depth of field.\n\nFINAL PRIORITY:\nReproduce the same photograph with maximum visual similarity. Keep the original pose, crossed legs, hand positions, black cap, all-black outfit, tree arrangement, autumn environment, and camera perspective. Only adapt the subject into a young adult Iranian man. No earrings, bracelets, necklaces, or feminine styling."
         }
       ],
-      "last_message_id": 5412,
-      "last_user_message_id": 5412,
+      "last_message_id": 5414,
+      "last_user_message_id": 5414,
       "processed_message_ids": [
         5393,
         5395,
@@ -3635,18 +3640,18 @@
         5404,
         5407,
         5409,
-        5412
+        5412,
+        5414
       ],
       "flow_id": "791be2976a52",
-      "stage_token": "38d7e7f7ea",
-      "revision": 12,
+      "stage_token": "12ce6f0a1e",
+      "revision": 13,
       "mode": "create",
-      "prompt_sent_token": "38d7e7f7ea",
+      "prompt_sent_token": null,
       "name": "Autumn Noir Elegance",
       "number": 41,
       "suitable": "پرتره فشن پاییزی در جنگل با استایل تمام مشکی، کلاه کپ، ژست تکیه به درخت و نور طبیعی؛ در دو نسخه دخترانه و پسرانه با مدل ایرانی.",
-      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام",
-      "pending_label": "ChatGPT-Boy"
+      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام"
     }
   },
   "settings": {
