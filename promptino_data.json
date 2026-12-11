@@ -3669,29 +3669,31 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
       ],
       "buttons": [],
-      "last_message_id": 5447,
-      "last_user_message_id": 5447,
+      "last_message_id": 5450,
+      "last_user_message_id": 5450,
       "processed_message_ids": [
         5438,
         5441,
         5443,
         5445,
-        5447
+        5447,
+        5450
       ],
       "flow_id": "c69ce5937c43",
-      "stage_token": "71344ed933",
-      "revision": 7,
+      "stage_token": "38cd54bd19",
+      "revision": 8,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Purple Princess Night",
       "number": 42,
       "suitable": "پرتره فشن شبانه با موهای بلند بنفش، لباس مجلسی آبی و بنفش، پس‌زمینه شهری و برج میلاد تهران؛ با حال‌وهوای فانتزی و نورپردازی شبانه.",
-      "for_what": "ساخت عکس پروفایل فانتزی\nعکاسی فشن و پرتره شبانه\nساخت مدل دختر ایرانی\nتصاویر استایل پرنسسی\nبازسازی عکس با هوش مصنوعی\nتولید تصاویر حرفه‌ای برای اینستاگرام"
+      "for_what": "ساخت عکس پروفایل فانتزی\nعکاسی فشن و پرتره شبانه\nساخت مدل دختر ایرانی\nتصاویر استایل پرنسسی\nبازسازی عکس با هوش مصنوعی\nتولید تصاویر حرفه‌ای برای اینستاگرام",
+      "pending_label": "ChatGPT"
     }
   },
   "settings": {
