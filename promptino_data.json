@@ -3685,7 +3685,7 @@
       "stage_token": "8f244e1eff",
       "revision": 4,
       "mode": "create",
-      "prompt_sent_token": null,
+      "prompt_sent_token": "8f244e1eff",
       "name": "Purple Princess Night",
       "number": 42
     }
