@@ -3612,7 +3612,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_prompt",
+      "step": "buttons",
       "photos": [
         "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
@@ -3627,10 +3627,15 @@
           "key": "chatgpt_boy",
           "label": "ChatGPT-Boy",
           "prompt": "Use the uploaded reference image as the primary visual reference. Recreate the same photograph featuring a young adult Iranian man while preserving the original composition, pose, camera perspective, autumn forest environment, and minimalist black fashion aesthetic.\n\nSUBJECT:\nA handsome young adult Iranian man with naturally masculine facial features, defined but realistic jawline, dark expressive eyes, thick eyebrows, and natural skin texture. Thick dark hair, slightly wavy and naturally textured, partially visible beneath his cap. Clean-shaven or with very subtle natural stubble.\n\nOUTFIT:\nA black minimalist baseball cap with a curved brim, fitted black long-sleeved high-neck sweater, loose black straight-leg trousers, and black chunky sneakers or ankle boots. A simple black wristwatch is acceptable. No earrings, bracelets, necklaces, or feminine accessories.\n\nPOSE — STRICT REFERENCE MATCH:\nThe man leans naturally against the large tree trunk on the left side of the composition. One hand rests inside the front pocket of his trousers. His other hand gently touches the brim of his black cap. His torso leans against the tree, with one leg straight and the other bent and crossed casually in front. Preserve the original body direction, shoulder angles, hand positions, leg crossing, head angle, and relaxed confident expression. Do not mirror the image.\n\nENVIRONMENT:\nAn autumn forest with two prominent tree trunks framing the subject. A large textured tree trunk stands directly behind him on the left, while another thick tree trunk occupies the right foreground, slightly out of focus. Golden yellow foliage, autumn branches, and dry brown, yellow, and orange leaves cover the ground.\n\nCAMERA AND COMPOSITION:\nSquare 1:1 aspect ratio. Full-body environmental portrait with the entire figure and footwear visible. Eye-level camera, moderate shooting distance, approximately 50mm equivalent lens. Preserve the original subject-to-frame ratio, tree placement, foreground obstruction, and forest depth.\n\nLIGHTING AND COLORS:\nSoft natural autumn daylight, gentle realistic shadows, golden foliage, earthy brown bark, and deep black clothing. Natural skin tones and balanced contrast.\n\nPHOTOGRAPHIC STYLE:\nPhotorealistic masculine autumn fashion photography, realistic anatomy, natural hands, detailed fabric textures, authentic tree bark, and moderate depth of field.\n\nFINAL PRIORITY:\nReproduce the same photograph with maximum visual similarity. Keep the original pose, crossed legs, hand positions, black cap, all-black outfit, tree arrangement, autumn environment, and camera perspective. Only adapt the subject into a young adult Iranian man. No earrings, bracelets, necklaces, or feminine styling."
+        },
+        {
+          "key": "gemini_girl",
+          "label": "Gemini-Girl",
+          "prompt": "Use the uploaded photograph as a strict image-to-image reference. Recreate the same autumn fashion photograph with a young adult Iranian woman.\n\nSUBJECT:\nYoung Iranian woman with long voluminous blonde-highlighted hair, dark roots, loose cascading waves, elegant natural facial features, dark eyes, defined eyebrows, and realistic skin texture.\n\nOUTFIT:\nBlack baker-boy cap, fitted black long-sleeved high-neck top, loose black wide-leg trousers, black chunky ankle boots, and minimal gold bracelets.\n\nPOSE:\nShe leans against the large tree trunk on the left. One hand is inside her trouser pocket, while the other gently touches the brim of her cap. One leg is straight and the other bent and crossed casually in front. Preserve the original hand positions, body angle, head direction, and leg arrangement.\n\nENVIRONMENT:\nAutumn woodland with a large textured tree trunk behind the woman on the left and another massive tree trunk in the right foreground. Golden foliage, autumn branches, and a ground covered in dry yellow, orange, and brown leaves.\n\nCAMERA:\nSquare 1:1 aspect ratio, full-body fashion portrait, entire figure and footwear visible, eye-level viewpoint, approximately 50mm equivalent lens. Preserve original framing and subject size.\n\nLIGHTING:\nSoft natural daylight, realistic autumn shadows, warm golden foliage, earthy browns, and deep black clothing.\n\nSTYLE:\nHigh-resolution photorealistic fashion photography, realistic skin and hair, natural fabric folds, detailed tree bark, and moderate background blur.\n\nSTRICT REQUIREMENTS:\nMaintain the original pose, crossed legs, hand placement, tree positions, foreground tree, autumn atmosphere, and camera distance. Do not redesign the environment or crop the subject."
         }
       ],
-      "last_message_id": 5417,
-      "last_user_message_id": 5417,
+      "last_message_id": 5419,
+      "last_user_message_id": 5419,
       "processed_message_ids": [
         5393,
         5395,
@@ -3642,18 +3647,18 @@
         5409,
         5412,
         5414,
-        5417
+        5417,
+        5419
       ],
       "flow_id": "791be2976a52",
-      "stage_token": "b954f44774",
-      "revision": 15,
+      "stage_token": "418283ebd5",
+      "revision": 16,
       "mode": "create",
-      "prompt_sent_token": "b954f44774",
+      "prompt_sent_token": null,
       "name": "Autumn Noir Elegance",
       "number": 41,
       "suitable": "پرتره فشن پاییزی در جنگل با استایل تمام مشکی، کلاه کپ، ژست تکیه به درخت و نور طبیعی؛ در دو نسخه دخترانه و پسرانه با مدل ایرانی.",
-      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام",
-      "pending_label": "Gemini-Girl"
+      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام"
     }
   },
   "settings": {
