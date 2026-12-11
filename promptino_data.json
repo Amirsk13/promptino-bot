@@ -1819,8 +1819,18 @@
       "photos": [
         "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
       ],
-      "channel_message_ids": [],
-      "archive_message_ids": []
+      "channel_message_ids": [
+        130
+      ],
+      "archive_message_ids": [
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637
+      ]
     }
   },
   "vip": {
