@@ -3612,31 +3612,33 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
       ],
       "buttons": [],
-      "last_message_id": 5404,
-      "last_user_message_id": 5404,
+      "last_message_id": 5407,
+      "last_user_message_id": 5407,
       "processed_message_ids": [
         5393,
         5395,
         5398,
         5400,
         5402,
-        5404
+        5404,
+        5407
       ],
       "flow_id": "791be2976a52",
-      "stage_token": "ed5d4b6f96",
-      "revision": 8,
+      "stage_token": "2f1b063b15",
+      "revision": 9,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Autumn Noir Elegance",
       "number": 41,
       "suitable": "پرتره فشن پاییزی در جنگل با استایل تمام مشکی، کلاه کپ، ژست تکیه به درخت و نور طبیعی؛ در دو نسخه دخترانه و پسرانه با مدل ایرانی.",
-      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام"
+      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام",
+      "pending_label": "ChatGPT-Girl"
     }
   },
   "settings": {
