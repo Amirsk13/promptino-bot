@@ -3701,56 +3701,7 @@
   },
   "active_order_states": {},
   "active_admin_states": {},
-  "active_post_states": {
-    "676953423": {
-      "type": "post",
-      "step": "buttons",
-      "photos": [
-        "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
-      ],
-      "buttons": [
-        {
-          "key": "chatgpt",
-          "label": "ChatGPT",
-          "prompt": "Use the uploaded reference image as the primary visual reference. Recreate the same nighttime fashion portrait featuring a beautiful young adult Iranian woman. Preserve the original composition, pose, hairstyle, dress, city skyline, lighting, and overall aesthetic.\n\nSUBJECT:\nA beautiful young adult Iranian woman with delicate natural facial features, light olive skin, expressive light-colored eyes, defined eyebrows, and naturally full lips. Her expression is confident, elegant, and slightly dreamy. Her head is gently tilted toward one shoulder while looking directly into the camera.\n\nHAIR:\nVery long, voluminous purple hair with rich violet and lavender tones. Deep side part, smooth roots, and loose flowing waves cascading over both shoulders and down her chest. The purple hair color is an essential visual feature and must remain vivid and realistic.\n\nMAKEUP:\nElegant glamorous makeup, soft blue and purple eyeshadow, defined eyeliner, long eyelashes, subtle blush, and rich rose-pink lipstick. Keep facial details realistic and avoid excessive beauty filters.\n\nOUTFIT:\nAn elegant strapless blue-purple princess-style evening gown with a structured corset bodice, delicate translucent lavender ruffles, subtle glittering fabric details, and flowing sheer purple-blue fabric draped around the upper arms. Preserve the original dress silhouette and color palette. The outfit should look luxurious and sophisticated.\n\nACCESSORIES:\nA delicate small pendant necklace. Keep accessories minimal.\n\nPOSE:\nMedium close-up portrait from approximately the waist or upper torso upward. Her body faces slightly toward the camera, with her head gently tilted. Both shoulders remain relaxed. Preserve the original arm placement and the flowing fabric around her arms.\n\nENVIRONMENT:\nA nighttime rooftop or elevated terrace overlooking Tehran. The Milad Tower is clearly visible in the left background, illuminated in purple and white. A wide urban skyline with numerous warm and cool city lights extends across the background. Dark night sky above the city. A small colorful cartoon pony character is partially visible behind her left shoulder, as in the reference image.\n\nCAMERA AND COMPOSITION:\nSquare 1:1 aspect ratio. Medium close-up environmental portrait. Subject centered slightly toward the right, with the Milad Tower visible over her left shoulder. Camera at approximately eye level, natural portrait perspective, approximately 50–70mm equivalent lens. Preserve the original camera distance and subject-to-background proportions.\n\nLIGHTING:\nNighttime photography with soft frontal illumination on the face and upper body. Background city lights remain visible and slightly softened. Natural facial highlights, subtle shadows, and balanced exposure. Avoid completely darkening the city.\n\nCOLOR GRADING:\nRich purple and violet hair, blue-lavender dress, warm golden city lights, cool nighttime background, and natural skin tones. Elegant cinematic color contrast.\n\nPHOTOGRAPHIC STYLE:\nPhotorealistic luxury fashion photography, realistic skin texture, detailed individual hair strands, authentic fabric transparency, delicate glitter details, and professional nighttime portrait quality.\n\nFINAL PRIORITY:\nRecreate the original reference as closely as possible. Preserve the purple hair, blue-purple dress, head tilt, direct gaze, Milad Tower, nighttime Tehran skyline, and overall framing. Do not replace the environment or change the main visual identity."
-        },
-        {
-          "key": "gemini",
-          "label": "Gemini",
-          "prompt": "Use the uploaded image as a strict image-to-image reference. Generate a photorealistic nighttime fashion portrait of a young adult Iranian woman.\n\nSUBJECT:\nYoung Iranian woman with naturally elegant facial proportions, light olive skin, expressive light-colored eyes, defined eyebrows, and full rose-colored lips. Confident, elegant expression with direct eye contact and a gentle head tilt.\n\nHAIR:\nExtremely long, voluminous violet-purple hair with lavender highlights, a deep side part, and loose cascading waves over both shoulders.\n\nMAKEUP:\nGlamorous blue-purple eyeshadow, elegant eyeliner, long lashes, subtle blush, and rose-pink lipstick.\n\nOUTFIT:\nStrapless blue-purple evening gown with a structured corset bodice, translucent lavender ruffles, delicate glitter details, and sheer flowing fabric draped around the upper arms. Small delicate pendant necklace.\n\nPOSE:\nMaintain the reference pose, head tilt, shoulder direction, relaxed arms, and elegant posture. Medium close-up framing.\n\nBACKGROUND:\nNighttime elevated terrace overlooking Tehran. The illuminated Milad Tower must be clearly visible on the left side of the image. Preserve the expansive city skyline, colorful urban lights, dark sky, and partially visible colorful cartoon pony character behind the left shoulder.\n\nCAMERA:\nSquare 1:1 composition, eye-level camera, approximately 50–70mm portrait lens, medium close-up framing. Keep the subject and background in their original relative positions.\n\nLIGHTING:\nSoft frontal illumination on the subject, realistic nighttime exposure, visible city lights, subtle highlights, and natural shadows.\n\nSTYLE:\nHigh-end photorealistic fashion editorial photography, realistic skin, detailed hair, authentic dress texture, cinematic nighttime atmosphere, and refined color grading.\n\nSTRICT REQUIREMENTS:\nDo not change the purple hair color, dress design, pose, head tilt, Milad Tower position, city skyline, or overall composition. Avoid excessive background blur, artificial skin, cartoon-like facial features, and unnecessary accessories."
-        },
-        {
-          "key": "nano_banana_pro",
-          "label": "Nano Banana Pro",
-          "prompt": "REFERENCE-LOCKED IMAGE RECREATION — IRANIAN GIRL\n\nUse the uploaded reference photograph as the primary image reference. Recreate the same nighttime portrait with a young adult Iranian female model.\n\nFACE:\nNatural beautiful Iranian facial features, light olive skin, expressive light-colored eyes, defined eyebrows, naturally full lips, realistic skin texture, and an elegant confident expression.\n\nHAIR — CRITICAL:\nVery long, voluminous purple hair with rich violet and lavender tones. Deep side part and loose flowing waves extending over both shoulders. Preserve the vivid purple color.\n\nMAKEUP:\nGlamorous blue-purple eyeshadow, defined eyeliner, long lashes, subtle blush, and rose-pink lipstick.\n\nDRESS:\nStrapless blue-purple princess-style evening gown, structured corset bodice, translucent lavender ruffles, subtle glittering details, and sheer flowing fabric draped around the upper arms. Small delicate pendant necklace.\n\nPOSE LOCK:\nMaintain the original three-quarter body orientation, gentle head tilt, direct gaze toward the camera, relaxed shoulders, and original arm positioning. Keep the same medium close-up framing.\n\nBACKGROUND LOCK:\nNighttime rooftop overlooking Tehran. Illuminated Milad Tower positioned clearly on the left side. Wide nighttime city skyline with numerous warm and cool lights. Dark sky. Preserve the small partially visible colorful cartoon pony character behind the subject's left shoulder.\n\nCAMERA:\nSquare 1:1 aspect ratio, medium close-up portrait, eye-level perspective, approximately 50–70mm equivalent lens. Preserve original subject scale, camera distance, and framing.\n\nLIGHTING:\nSoft frontal light on the face, realistic nighttime exposure, visible city lights, subtle shadows, and balanced highlights.\n\nCOLOR:\nVivid purple hair, blue-lavender gown, warm city lights, cool dark background, and natural skin tones.\n\nQUALITY:\nUltra-realistic professional fashion photography, detailed hair strands, realistic skin pores, authentic translucent fabric, natural anatomy, and cinematic nighttime color grading.\n\nSTRICT PRIORITY:\nPreserve the original photograph's composition, pose, hair color, dress design, Tehran skyline, Milad Tower, and lighting. Only refine the subject into a realistic young adult Iranian woman. Do not redesign the scene."
-        }
-      ],
-      "last_message_id": 5462,
-      "last_user_message_id": 5462,
-      "processed_message_ids": [
-        5438,
-        5441,
-        5443,
-        5445,
-        5447,
-        5450,
-        5452,
-        5455,
-        5457,
-        5460,
-        5462
-      ],
-      "flow_id": "c69ce5937c43",
-      "stage_token": "6ba4298950",
-      "revision": 15,
-      "mode": "create",
-      "prompt_sent_token": null,
-      "name": "Purple Princess Night",
-      "number": 42,
-      "suitable": "پرتره فشن شبانه با موهای بلند بنفش، لباس مجلسی آبی و بنفش، پس‌زمینه شهری و برج میلاد تهران؛ با حال‌وهوای فانتزی و نورپردازی شبانه.",
-      "for_what": "ساخت عکس پروفایل فانتزی\nعکاسی فشن و پرتره شبانه\nساخت مدل دختر ایرانی\nتصاویر استایل پرنسسی\nبازسازی عکس با هوش مصنوعی\nتولید تصاویر حرفه‌ای برای اینستاگرام"
-    }
-  },
+  "active_post_states": {},
   "settings": {
     "notifications": {
       "new_order": true,
