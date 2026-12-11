@@ -3669,7 +3669,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIVPmsb2fmK0lizVCuY6cKaS3GdVdDlAAKqEmsb_ljZUM31u0LTiy1cAQADAgADeQADPQQ"
       ],
@@ -3685,8 +3685,8 @@
           "prompt": "Use the uploaded image as a strict image-to-image reference. Generate a photorealistic nighttime fashion portrait of a young adult Iranian woman.\n\nSUBJECT:\nYoung Iranian woman with naturally elegant facial proportions, light olive skin, expressive light-colored eyes, defined eyebrows, and full rose-colored lips. Confident, elegant expression with direct eye contact and a gentle head tilt.\n\nHAIR:\nExtremely long, voluminous violet-purple hair with lavender highlights, a deep side part, and loose cascading waves over both shoulders.\n\nMAKEUP:\nGlamorous blue-purple eyeshadow, elegant eyeliner, long lashes, subtle blush, and rose-pink lipstick.\n\nOUTFIT:\nStrapless blue-purple evening gown with a structured corset bodice, translucent lavender ruffles, delicate glitter details, and sheer flowing fabric draped around the upper arms. Small delicate pendant necklace.\n\nPOSE:\nMaintain the reference pose, head tilt, shoulder direction, relaxed arms, and elegant posture. Medium close-up framing.\n\nBACKGROUND:\nNighttime elevated terrace overlooking Tehran. The illuminated Milad Tower must be clearly visible on the left side of the image. Preserve the expansive city skyline, colorful urban lights, dark sky, and partially visible colorful cartoon pony character behind the left shoulder.\n\nCAMERA:\nSquare 1:1 composition, eye-level camera, approximately 50–70mm portrait lens, medium close-up framing. Keep the subject and background in their original relative positions.\n\nLIGHTING:\nSoft frontal illumination on the subject, realistic nighttime exposure, visible city lights, subtle highlights, and natural shadows.\n\nSTYLE:\nHigh-end photorealistic fashion editorial photography, realistic skin, detailed hair, authentic dress texture, cinematic nighttime atmosphere, and refined color grading.\n\nSTRICT REQUIREMENTS:\nDo not change the purple hair color, dress design, pose, head tilt, Milad Tower position, city skyline, or overall composition. Avoid excessive background blur, artificial skin, cartoon-like facial features, and unnecessary accessories."
         }
       ],
-      "last_message_id": 5457,
-      "last_user_message_id": 5457,
+      "last_message_id": 5460,
+      "last_user_message_id": 5460,
       "processed_message_ids": [
         5438,
         5441,
@@ -3696,17 +3696,19 @@
         5450,
         5452,
         5455,
-        5457
+        5457,
+        5460
       ],
       "flow_id": "c69ce5937c43",
-      "stage_token": "432f565ce5",
-      "revision": 13,
+      "stage_token": "2362f40801",
+      "revision": 14,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Purple Princess Night",
       "number": 42,
       "suitable": "پرتره فشن شبانه با موهای بلند بنفش، لباس مجلسی آبی و بنفش، پس‌زمینه شهری و برج میلاد تهران؛ با حال‌وهوای فانتزی و نورپردازی شبانه.",
-      "for_what": "ساخت عکس پروفایل فانتزی\nعکاسی فشن و پرتره شبانه\nساخت مدل دختر ایرانی\nتصاویر استایل پرنسسی\nبازسازی عکس با هوش مصنوعی\nتولید تصاویر حرفه‌ای برای اینستاگرام"
+      "for_what": "ساخت عکس پروفایل فانتزی\nعکاسی فشن و پرتره شبانه\nساخت مدل دختر ایرانی\nتصاویر استایل پرنسسی\nبازسازی عکس با هوش مصنوعی\nتولید تصاویر حرفه‌ای برای اینستاگرام",
+      "pending_label": "Nano Banana Pro"
     }
   },
   "settings": {
