@@ -3612,7 +3612,7 @@
   "active_post_states": {
     "676953423": {
       "type": "post",
-      "step": "button_label",
+      "step": "button_prompt",
       "photos": [
         "AgACAgQAAxkBAAIVEWsb0F9mOxOAdkmrgtsHbRc-g-Q8AAKkEmsb_ljZUMtLhFAmvZkpAQADAgADeQADPQQ",
         "AgACAgQAAxkBAAIVE2sb0GXLAUyfkZEqb5Ebua8PNrawAAKlEmsb_ljZUK0e7m3JSelAAQADAgADeQADPQQ"
@@ -3634,8 +3634,8 @@
           "prompt": "Use the uploaded photograph as a strict image-to-image reference. Recreate the same autumn fashion photograph with a young adult Iranian woman.\n\nSUBJECT:\nYoung Iranian woman with long voluminous blonde-highlighted hair, dark roots, loose cascading waves, elegant natural facial features, dark eyes, defined eyebrows, and realistic skin texture.\n\nOUTFIT:\nBlack baker-boy cap, fitted black long-sleeved high-neck top, loose black wide-leg trousers, black chunky ankle boots, and minimal gold bracelets.\n\nPOSE:\nShe leans against the large tree trunk on the left. One hand is inside her trouser pocket, while the other gently touches the brim of her cap. One leg is straight and the other bent and crossed casually in front. Preserve the original hand positions, body angle, head direction, and leg arrangement.\n\nENVIRONMENT:\nAutumn woodland with a large textured tree trunk behind the woman on the left and another massive tree trunk in the right foreground. Golden foliage, autumn branches, and a ground covered in dry yellow, orange, and brown leaves.\n\nCAMERA:\nSquare 1:1 aspect ratio, full-body fashion portrait, entire figure and footwear visible, eye-level viewpoint, approximately 50mm equivalent lens. Preserve original framing and subject size.\n\nLIGHTING:\nSoft natural daylight, realistic autumn shadows, warm golden foliage, earthy browns, and deep black clothing.\n\nSTYLE:\nHigh-resolution photorealistic fashion photography, realistic skin and hair, natural fabric folds, detailed tree bark, and moderate background blur.\n\nSTRICT REQUIREMENTS:\nMaintain the original pose, crossed legs, hand placement, tree positions, foreground tree, autumn atmosphere, and camera distance. Do not redesign the environment or crop the subject."
         }
       ],
-      "last_message_id": 5419,
-      "last_user_message_id": 5419,
+      "last_message_id": 5422,
+      "last_user_message_id": 5422,
       "processed_message_ids": [
         5393,
         5395,
@@ -3648,17 +3648,19 @@
         5412,
         5414,
         5417,
-        5419
+        5419,
+        5422
       ],
       "flow_id": "791be2976a52",
-      "stage_token": "b027cf1adc",
-      "revision": 17,
+      "stage_token": "79407398bc",
+      "revision": 18,
       "mode": "create",
       "prompt_sent_token": null,
       "name": "Autumn Noir Elegance",
       "number": 41,
       "suitable": "پرتره فشن پاییزی در جنگل با استایل تمام مشکی، کلاه کپ، ژست تکیه به درخت و نور طبیعی؛ در دو نسخه دخترانه و پسرانه با مدل ایرانی.",
-      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام"
+      "for_what": "عکاسی فشن و استایل خیابانی\nساخت عکس پروفایل حرفه‌ای\nپرتره پاییزی و طبیعت‌محور\nبازسازی عکس با هوش مصنوعی\nتبدیل مدل دخترانه به پسرانه\nساخت تصاویر واقع‌گرایانه برای اینستاگرام",
+      "pending_label": "Gemini-Boy"
     }
   },
   "settings": {
