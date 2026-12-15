@@ -3710,7 +3710,7 @@
   "active_order_states": {
     "9058405195": {
       "type": "normal",
-      "step": "variants",
+      "step": "contact",
       "items": [],
       "contact": "",
       "receipt": null,
@@ -3719,7 +3719,12 @@
       "last_message_id": 5476,
       "prompt_ids": [
         "p42"
-      ]
+      ],
+      "selected_variant": [
+        "p42",
+        "chatgpt"
+      ],
+      "price": 100000
     }
   },
   "active_admin_states": {},
