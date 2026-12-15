@@ -3710,12 +3710,16 @@
   "active_order_states": {
     "9058405195": {
       "type": "normal",
-      "step": "what",
+      "step": "variants",
       "items": [],
       "contact": "",
       "receipt": null,
       "ref_photo": null,
-      "flow_id": "c2b1762846bf"
+      "flow_id": "c2b1762846bf",
+      "last_message_id": 5476,
+      "prompt_ids": [
+        "p42"
+      ]
     }
   },
   "active_admin_states": {},
