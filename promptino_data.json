@@ -3731,7 +3731,7 @@
     "676953423": {
       "type": "vip_edit",
       "mode": "edit",
-      "step": "buttons",
+      "step": "edit_price",
       "key": "VIP-2",
       "title": "Retro Vinyl Portrait For Girls",
       "price": 200000,
@@ -3754,7 +3754,7 @@
         }
       ],
       "flow_id": "dc551d9165e2",
-      "stage_token": "4b90b52613",
+      "stage_token": "27ed35c5f8",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
