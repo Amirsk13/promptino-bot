@@ -1977,7 +1977,16 @@
           "prompt": "Transform the uploaded reference image into an ultra-photorealistic luxury princess portrait using high-fidelity image-to-image generation.\n\nIDENTITY AND FACE:\nA beautiful young adult woman with realistic human facial anatomy, fair peach-toned skin, blue-gray eyes, delicate eyebrows, long eyelashes, naturally rosy lips, and subtle blush. Preserve natural facial proportions and realistic skin pores.\n\nHAIRSTYLE:\nVoluminous golden-blonde royal updo with an elegant rounded bun, detailed sculpted curls, and loose face-framing strands. Realistic individual hair fibers and natural hair highlights.\n\nTIARA:\nIntricate silver jeweled tiara with numerous sparkling blue gemstones, positioned across the front of the updo.\n\nJEWELRY:\nMatching blue crystal dangling earrings and an ornate silver choker with a large central blue gemstone pendant.\n\nDRESS:\nIcy-blue luxury princess gown, sweetheart neckline, densely crystal-encrusted bodice, silver decorative embroidery, and translucent off-shoulder puff sleeves. Preserve the original neckline, sleeve placement, and gemstone details.\n\nPOSE:\nThree-quarter chest-up portrait, shoulders slightly angled, head turned gently toward the right side of the frame, eyes looking sideways and slightly downward. Graceful, calm, dreamy expression.\n\nCAMERA:\nVertical 4:5 composition, professional close-up fashion portrait, eye-level perspective, approximately 85mm lens, natural facial proportions, shallow depth of field, sharp eyes.\n\nENVIRONMENT:\nSmooth dusty-mauve studio background, softly blurred, minimal and uncluttered.\n\nLIGHTING:\nSoft warm studio illumination, delicate golden hair rim lighting, realistic shadows, natural skin highlights, and detailed crystal reflections.\n\nVISUAL QUALITY:\nExtremely photorealistic human portrait photography, professional luxury fashion editorial, natural skin texture, realistic blonde hair, physically accurate jewelry, detailed fabric construction, authentic optical depth of field.\n\nREFERENCE PRIORITY:\nPreserve the reference's hairstyle, crown, earrings, necklace, dress, neckline, shoulder position, head angle, gaze, and composition.\n\nNEGATIVE CONSTRAINTS:\nNo cartoon, no anime, no 3D CGI appearance, no illustration, no doll face, no plastic skin, no artificial facial proportions, no excessive smoothing, no additional accessories, no altered clothing, and no unnecessary background objects.\n\nThe final image must convincingly resemble a real professional photograph of a princess-inspired fashion model, not an animated character."
         }
       },
-      "audience": "girls"
+      "audience": "girls",
+      "archive_message_ids": [
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672
+      ]
     }
   },
   "orders": [
