@@ -3735,7 +3735,7 @@
       "key": "VIP-3",
       "title": "Sunflower Shadow Portrait For Girls",
       "price": 230000,
-      "audience": "both",
+      "audience": "girls",
       "buttons": [
         {
           "key": "chatgpt",
@@ -3754,7 +3754,7 @@
         }
       ],
       "flow_id": "b1b165f74c6b",
-      "stage_token": "213119ff1a",
+      "stage_token": "e5ddead04d",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
