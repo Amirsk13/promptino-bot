@@ -1949,7 +1949,16 @@
           "prompt": "Reconstruct the uploaded reference as a highly realistic cinematic photograph, preserving its composition, pose, wardrobe, wind direction, and sunset atmosphere while using a different young Iranian female model with a naturally distinctive face.\n\nThe woman has long, thick, dark brown-black hair swept dramatically across her face and streaming toward the left in the wind. Her face is turned slightly left in a three-quarter view, her gaze is directed into the distance, and she has a subtle, serene smile. She wears large fluffy white earmuffs, a dark charcoal-brown winter jacket with a thick cream shearling collar, and a pale ribbed turtleneck. Her arm extends backward toward the left side of the frame, holding a small loop-shaped object.\n\nMatch the reference framing: vertical 4:5 image, close medium portrait, subject occupying the right-center, slightly low camera viewpoint, extended arm visible behind her, and windblown hair crossing the foreground. Background: uncluttered open sky in soft gray, fading to peach and amber at the horizon, with a narrow strip of distant blurred dark hills.\n\nLighting must remain naturally warm and directional, resembling late golden hour, with subtle rim light on individual hair strands, gentle highlights across the face, and deep but detailed shadows in the coat. Apply realistic skin pores, natural facial proportions, detailed shearling fibers, shallow depth of field, subtle film grain, restrained warm color grading, and authentic editorial photography quality.\n\nKeep the face clearly visible through the moving hair. Do not change the core pose, clothing, framing, or lighting design. No illustration, CGI appearance, excessive retouching, artificial glow, exaggerated makeup, extra fingers, or distorted anatomy."
         }
       },
-      "audience": "girls"
+      "audience": "girls",
+      "archive_message_ids": [
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665
+      ]
     },
     "VIP-5": {
       "title": "Royal Crystal Princess",
