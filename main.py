@@ -195,8 +195,6 @@ def restore_order_states():
             ensure_order_flow_state(restored)
             STATES[key]=restored
 
-restore_order_states()
-
 def _restore_admin_states():
     saved=DATA.get('active_admin_states',{})
     if not isinstance(saved,dict): return
@@ -231,6 +229,8 @@ def ensure_order_flow_state(state):
         return state
     state.setdefault('flow_id', new_order_flow_id())
     return state
+
+restore_order_states()
 
 def order_state_matches(uid, flow_id=None, expected_types=None, expected_steps=None):
     s=STATES.get(uid)
@@ -652,6 +652,18 @@ def vip_admin(cid):
     for k,v in DATA.get('vip',{}).items(): rows.append([btn(f'✏️ {vip_label(k,v)}',f'vip_edit|{k}'),btn('🗑 حذف',f'vip_delete|{k}')])
     rows.append([btn('🔙 مدیریت','admin_menu')]); send(cid,'👑 VIP',kb(rows))
 
+def vip_audience_label(audience):
+    return {'girls':'👧 دخترها','boys':'👦 پسرها','both':'👧👦 هر دو'}.get(audience,'👧👦 هر دو')
+
+def vip_add_audience_kb(s):
+    flow=s.get('flow_id',''); tok=s.get('stage_token','')
+    return kb([
+        [btn('👧 دخترها',f'vip_add_audience|girls|{flow}|{tok}')],
+        [btn('👦 پسرها',f'vip_add_audience|boys|{flow}|{tok}')],
+        [btn('👧👦 هر دو',f'vip_add_audience|both|{flow}|{tok}')],
+        [btn('❌ لغو',f'vip_add_cancel|{flow}|{tok}')]
+    ])
+
 def vip_add_buttons(s):
     flow=s.get('flow_id','')
     tok=s.get('stage_token','')
@@ -672,6 +684,8 @@ def vip_edit_menu(s):
     # Button names first, then exactly four management actions.
     flow=s.get('flow_id',''); tok=s.get('stage_token','')
     rows=[[btn('✏️ تغییر عنوان',f'vip_edit_meta|{flow}|title|{tok}'),btn('💰 تغییر قیمت',f'vip_edit_meta|{flow}|price|{tok}')]]
+    audience=s.get('audience','both')
+    rows.append([btn(f'🎯 مناسب برای: {vip_audience_label(audience)}',f'vip_edit_audience_menu|{flow}|{tok}')])
     buttons=s.get('buttons',[])
     if buttons:
         for b in buttons:
@@ -725,8 +739,25 @@ def vip_add_message_seen(s, message_id):
     return False
 
 def vip_user(cid):
-    rows=[[btn(f'{vip_label(k,v)} — {money(v.get("price",0))} تومان',f'vip_buy|{k}')] for k,v in DATA.get('vip',{}).items()]
-    send(cid,'👑 پرامپت‌های VIP\n\nیک مورد را انتخاب کن:',kb(rows) if rows else None)
+    send(cid,'👑 پرامپت‌های VIP\n\nدسته موردنظرت را انتخاب کن:',kb([
+        [btn('👧 For Girls','vip_category|girls')],
+        [btn('👦 For Boys','vip_category|boys')]
+    ]))
+
+def vip_category_user(cid, category):
+    if category not in {'girls','boys'}:
+        return vip_user(cid)
+    rows=[]
+    for k,v in DATA.get('vip',{}).items():
+        audience=v.get('audience','both')
+        if audience in {category,'both'}:
+            rows.append([btn(f'{vip_label(k,v)} — {money(v.get("price",0))} تومان',f'vip_buy|{k}')])
+    rows.append([btn('🔙 بازگشت','user_vip')])
+    title='👧 VIP مخصوص دخترها' if category=='girls' else '👦 VIP مخصوص پسرها'
+    if not any(v.get('audience','both') in {category,'both'} for v in DATA.get('vip',{}).values()):
+        send(cid,title+'\n\nفعلاً موردی در این دسته ثبت نشده است.',kb(rows))
+    else:
+        send(cid,title+'\n\nیک مورد را انتخاب کن:',kb(rows))
 
 # ---------- reports ----------
 def start_report(uid):
@@ -1376,6 +1407,8 @@ def handle_state_message(uid,cid,m):
         # until a non-empty text prompt arrives; never pop it on an empty/photo message.
         if vip_add_message_seen(s, message_id):
             return True
+        if step=='audience':
+            send(cid,'🎯 لطفاً دسته‌بندی را با یکی از دکمه‌های بالا انتخاب کن.',vip_add_audience_kb(s)); return True
         if step=='title':
             if not text: send(cid,'❌ عنوان VIP نمی‌تواند خالی باشد.'); return True
             s['title']=text; vip_add_advance(s,'price'); send(cid,'💰 قیمت VIP را بفرست.'); return True
@@ -1916,6 +1949,10 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
     if data.startswith('training_view|'):
         i=int(data.split('|')[1]); t=DATA['trainings'][i]; send(cid,f'📚 {t.get("title","")}\n\n{t.get("text","")}'); return
     if data=='user_vip': vip_user(cid); return
+    if data.startswith('vip_category|'):
+        category=data.split('|',1)[1]
+        vip_category_user(cid,category)
+        return
     if data=='order_menu':
         if uid in STATES: return send(cid,'⚠️ یک سفارش در حال ثبت است. ابتدا همان سفارش را کامل یا لغو کن.')
         start_order(uid); return
@@ -2130,12 +2167,24 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
         reset_admin_flow(uid)
         flow_id=uuid.uuid4().hex[:12]
         STATES[uid]={
-            'type':'vip_add','step':'title','buttons':[],
+            'type':'vip_add','step':'audience','buttons':[],
             'last_message_id':None,'processed_message_ids':[],
             'flow_id':flow_id,'stage_token':uuid.uuid4().hex[:10]
         }
         persist_conversation_states_async()
-        send(cid,'👑 عنوان VIP را بفرست.')
+        send(cid,'🎯 این VIP برای چه کسانی مناسب است؟',vip_add_audience_kb(STATES[uid]))
+        return
+    if data.startswith('vip_add_audience|') and guard(uid,'vip'):
+        parts=data.split('|')
+        if len(parts)!=4: return
+        _,audience,flow_id,tok=parts
+        if audience not in {'girls','boys','both'}: return
+        s=STATES.get(uid)
+        if not s or s.get('type')!='vip_add' or s.get('flow_id')!=flow_id or s.get('stage_token')!=tok or s.get('step')!='audience': return
+        s['audience']=audience
+        if msgid: api('editMessageReplyMarkup',{'chat_id':cid,'message_id':msgid,'reply_markup':{'inline_keyboard':[]}})
+        vip_add_advance(s,'title')
+        send(cid,f'✅ دسته‌بندی انتخاب شد: {vip_audience_label(audience)}\n\n👑 عنوان VIP را بفرست.')
         return
     if data.startswith('vip_add_button|') and guard(uid,'vip'):
         parts=data.split('|')
@@ -2163,7 +2212,7 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
             return send(cid,'⚠️ حداقل یک دکمه و پرامپت برای VIP اضافه کن.',vip_add_buttons(s))
         nums=[int(re.sub(r'\D','',k)) for k in DATA.get('vip',{}) if re.sub(r'\D','',k)]
         key=f'VIP-{max(nums,default=0)+1}'
-        value={'title':s['title'],'price':s['price'],'variants':{b['key']:{'label':b['label'],'prompt':b['prompt']} for b in s['buttons']}}
+        value={'title':s['title'],'price':s['price'],'audience':s.get('audience','both'),'variants':{b['key']:{'label':b['label'],'prompt':b['prompt']} for b in s['buttons']}}
         DATA['vip'][key]=value
         save_data(f'Add {key}')
         if ARCHIVE_CHAT:
@@ -2202,7 +2251,7 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
         flow_id=uuid.uuid4().hex[:12]
         STATES[uid]={
             'type':'vip_edit','mode':'edit','step':'buttons','key':key,
-            'title':value.get('title',''),'price':int(value.get('price',0) or 0),
+            'title':value.get('title',''),'price':int(value.get('price',0) or 0),'audience':value.get('audience','both'),
             'buttons':buttons,'flow_id':flow_id,'stage_token':uuid.uuid4().hex[:10],
             'last_message_id':None,'vip_processed_message_ids':[],'vip_last_user_message_id':0
         }
@@ -2333,6 +2382,39 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
 
     if data=='vip_edit_noop' and guard(uid,'vip'):
         return
+    if data.startswith('vip_edit_audience_menu|') and guard(uid,'vip'):
+        parts=data.split('|')
+        if len(parts)!=3: return
+        _,flow_id,tok=parts
+        s=STATES.get(uid)
+        if not s or s.get('type')!='vip_edit' or s.get('mode')!='edit' or s.get('flow_id')!=flow_id or s.get('stage_token')!=tok or s.get('step')!='buttons': return
+        rows=[
+            [btn('👧 دخترها',f'vip_edit_audience|girls|{flow_id}|{tok}')],
+            [btn('👦 پسرها',f'vip_edit_audience|boys|{flow_id}|{tok}')],
+            [btn('👧👦 هر دو',f'vip_edit_audience|both|{flow_id}|{tok}')],
+            [btn('🔙 بازگشت',f'vip_edit_back_menu|{flow_id}|{tok}')]
+        ]
+        send(cid,'🎯 این VIP برای چه کسانی مناسب باشد؟',kb(rows))
+        return
+    if data.startswith('vip_edit_audience|') and guard(uid,'vip'):
+        parts=data.split('|')
+        if len(parts)!=4: return
+        _,audience,flow_id,tok=parts
+        if audience not in {'girls','boys','both'}: return
+        s=STATES.get(uid)
+        if not s or s.get('type')!='vip_edit' or s.get('mode')!='edit' or s.get('flow_id')!=flow_id or s.get('stage_token')!=tok or s.get('step')!='buttons': return
+        s['audience']=audience
+        vip_edit_advance(s,'buttons')
+        send(cid,f'✅ دسته‌بندی به «{vip_audience_label(audience)}» تغییر کرد.',vip_edit_menu(s))
+        return
+    if data.startswith('vip_edit_back_menu|') and guard(uid,'vip'):
+        parts=data.split('|')
+        if len(parts)!=3: return
+        _,flow_id,tok=parts
+        s=STATES.get(uid)
+        if not s or s.get('type')!='vip_edit' or s.get('mode')!='edit' or s.get('flow_id')!=flow_id or s.get('stage_token')!=tok or s.get('step')!='buttons': return
+        send(cid,'🔙 مدیریت VIP',vip_edit_menu(s))
+        return
     if data.startswith('vip_edit_meta|') and guard(uid,'vip'):
         parts=data.split('|')
         if len(parts)!=4: return
@@ -2417,6 +2499,7 @@ def callback(uid,cid,data,msgid=None,callback_id=None):
             return
         value['title']=s.get('title',value.get('title',''))
         value['price']=int(s.get('price',value.get('price',0)) or 0)
+        value['audience']=s.get('audience',value.get('audience','both'))
         value['variants']={b['key']:{'label':b['label'],'prompt':b['prompt']} for b in s['buttons']}
         save_data(f'Edit buttons {s.get("key")}')
         old_archive=list(value.get('archive_message_ids',[]))
