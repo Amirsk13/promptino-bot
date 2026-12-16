@@ -3735,7 +3735,7 @@
       "key": "VIP-1",
       "title": "Azure Bloom Reverie For Girls",
       "price": 25000,
-      "audience": "both",
+      "audience": "girls",
       "buttons": [
         {
           "key": "chatgpt",
@@ -3754,7 +3754,7 @@
         }
       ],
       "flow_id": "ce864a52942d",
-      "stage_token": "a75fa0bda5",
+      "stage_token": "80ceaaa180",
       "last_message_id": 5501,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
