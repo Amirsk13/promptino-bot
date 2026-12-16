@@ -3735,7 +3735,7 @@
       "key": "VIP-4",
       "title": "Windy Golden Hour For Girls",
       "price": 200000,
-      "audience": "both",
+      "audience": "girls",
       "buttons": [
         {
           "key": "chatgpt",
@@ -3754,7 +3754,7 @@
         }
       ],
       "flow_id": "b4f23bfe22b9",
-      "stage_token": "f78e056595",
+      "stage_token": "80a76984be",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
