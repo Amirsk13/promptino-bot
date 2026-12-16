@@ -1906,7 +1906,7 @@
     },
     "VIP-3": {
       "title": "Sunflower Shadow Portrait For Girls",
-      "price": 230000,
+      "price": 30000,
       "variants": {
         "chatgpt": {
           "label": "ChatGPT",
@@ -1920,7 +1920,8 @@
           "label": "Nano Banana Pro",
           "prompt": "STRICT IMAGE-TO-IMAGE RECONSTRUCTION — MAXIMUM REFERENCE FIDELITY\n\nUse the uploaded photograph as the base visual reference. Recreate the same photorealistic extreme close-up portrait with a young adult Iranian woman. Preserve the reference's composition, face placement, visible eye, hairstyle, sunflower overlap, light direction, shadow pattern, and warm color palette.\n\nFACE: Natural light olive skin, softly defined facial structure, thick dark eyebrows, long eyelashes, dark brown almond-shaped eye looking toward the camera, delicate nose, and full muted rose-brown lips. Calm, dreamy expression. Natural makeup and realistic skin texture.\n\nHAIR: Thick dark brown-black hair, slightly wavy, parted slightly off-center and falling along the right side of the face. Fine strands catch the sunlight.\n\nFLOWER PLACEMENT: A large bright yellow sunflower dominates the left foreground. Its layered petals partially obscure the woman's forehead, nose, and one side of her face. A large textured dark brown center is visible along the left edge. Add a few small white daisy-like flowers and subtle green stems at the lower-left. Preserve the flower's close-to-camera scale, petal structure, and overlap with the face.\n\nFRAMING: Square 1:1 extreme close-up. The woman's face fills the center and right side. The sunflower occupies approximately the left third to half of the frame. One eye remains clearly visible and in sharp focus; lips sit near the lower-center area. Keep the original tight crop and realistic perspective.\n\nLIGHTING: Strong warm sunlight from the upper-left, golden highlights across the flower and skin, natural directional shadows cast by sunflower petals across the cheek and nose, detailed dark hair, and realistic highlight roll-off.\n\nCAMERA: Close-range editorial portrait, natural 70–100mm lens look, shallow depth of field, sharp eye and foreground petals, softly blurred dark background, natural optical rendering.\n\nSTYLE: Photorealistic editorial beauty portrait, warm golden-hour tones, vivid sunflower yellow, realistic skin pores, natural makeup, muted rose-brown lips, subtle cinematic contrast, and an intimate artistic atmosphere.\n\nFIDELITY PRIORITY: Maintain the sunflower on the left, partial face occlusion, single clearly visible eye, direct gaze, floral shadows, warm sunlight, and square crop. If changing the model, use a distinct Iranian facial appearance without changing the composition.\n\nNEGATIVE CONSTRAINTS: fully visible face, flower moved to the right, multiple visible eyes, distorted flower center, malformed petals, artificial skin, excessive smoothing, exaggerated makeup, incorrect shadow direction, cool lighting, cluttered background, illustration, CGI, text, logos, watermark."
         }
-      }
+      },
+      "audience": "girls"
     },
     "VIP-4": {
       "title": "Windy Golden Hour For Girls",
