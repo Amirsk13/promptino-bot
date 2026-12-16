@@ -1893,7 +1893,16 @@
           "prompt": "STRICT IMAGE REFERENCE EDIT — PRESERVE ALL UNCHANGED DETAILS\n\nUse the uploaded image as the base reference. Recreate the same photorealistic overhead vintage portrait with a young Iranian woman. Preserve the original visual arrangement, pose, expression, camera perspective, proportions, accessories, and environment. Do not redesign the image.\n\nSUBJECT: Young Iranian woman with thick dark curly hair, a burgundy-black headband with tiny white dots, defined dark eyebrows, dark eyes, subtle winged eyeliner, natural skin texture, and muted deep-red lipstick. She looks toward frame-left with a subtle, playful smile.\n\nPOSE: Reclining on a richly patterned red-and-black Persian carpet. Head near the upper center; torso angled diagonally toward the lower-left. One hand holds a black vintage corded telephone receiver next to her cheek. Preserve the exact hand placement, finger count, wrist angle, telephone shape, and coiled cable.\n\nCLOTHING AND ACCESSORIES: Black garment with small red dots, delicate ring, and silver-toned metal wristwatch. Remove the existing forearm tattoo completely. Reconstruct the affected area with clean, natural skin that seamlessly matches the surrounding skin in tone, lighting, texture, and anatomy. NO tattoos, ink, lettering, symbols, or residual tattoo shadows on either visible forearm.\n\nBACKGROUND LOCK: Ornate red-and-black Persian-style carpet across the frame. Keep the partially cropped turntable at the upper-right, the black vinyl record with a yellow center label to the right of her head, and the small cropped dark rectangular object at the bottom-right. Preserve all object positions and relative sizes.\n\nCAMERA: Square 1:1 frame, steep overhead view, close editorial composition, natural 50mm photographic perspective, no wide-angle distortion, no mirroring or reframing.\n\nLIGHTING AND STYLE: Soft directional indoor lighting, natural facial highlights, gentle shadows, deep blacks, rich crimson and burgundy tones, realistic skin and hair texture, subtle analog grain, nostalgic cinematic color grading, high-end editorial photography.\n\nEDITING PRIORITY: Preserve everything from the reference except any explicitly requested model adaptation and complete tattoo removal. The forearm must look naturally unmarked, not blurred, patched, or artificially smoothed.\n\nNEGATIVE CONSTRAINTS: tattoo, tattoo residue, ink, body art, altered pose, changed gaze, changed hairstyle, missing headband, missing wristwatch, malformed hands, extra or missing fingers, altered telephone, displaced vinyl record, rearranged turntable, different carpet, excessive retouching, CGI, text, logos, watermark."
         }
       },
-      "audience": "girls"
+      "audience": "girls",
+      "archive_message_ids": [
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651
+      ]
     },
     "VIP-3": {
       "title": "Sunflower Shadow Portrait For Girls",
