@@ -3731,10 +3731,10 @@
     "676953423": {
       "type": "vip_edit",
       "mode": "edit",
-      "step": "edit_price",
+      "step": "buttons",
       "key": "VIP-4",
       "title": "Windy Golden Hour For Girls",
-      "price": 200000,
+      "price": 40000,
       "audience": "girls",
       "buttons": [
         {
@@ -3754,8 +3754,8 @@
         }
       ],
       "flow_id": "b4f23bfe22b9",
-      "stage_token": "d519706ba3",
-      "last_message_id": null,
+      "stage_token": "0b0d6e0833",
+      "last_message_id": 5521,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
     }
