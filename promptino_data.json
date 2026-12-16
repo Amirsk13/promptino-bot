@@ -3731,7 +3731,7 @@
     "676953423": {
       "type": "vip_edit",
       "mode": "edit",
-      "step": "buttons",
+      "step": "edit_price",
       "key": "VIP-1",
       "title": "Azure Bloom Reverie For Girls",
       "price": 220000,
@@ -3754,7 +3754,7 @@
         }
       ],
       "flow_id": "135559b4c1d5",
-      "stage_token": "916a164356",
+      "stage_token": "a2b2236d68",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
