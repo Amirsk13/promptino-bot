@@ -1836,7 +1836,7 @@
   "vip": {
     "VIP-1": {
       "title": "Azure Bloom Reverie For Girls",
-      "price": 220000,
+      "price": 50000,
       "variants": {
         "chatgpt": {
           "label": "ChatGPT",
@@ -1866,7 +1866,8 @@
         392,
         393,
         394
-      ]
+      ],
+      "audience": "girls"
     },
     "VIP-2": {
       "title": "Retro Vinyl Portrait For Girls",
