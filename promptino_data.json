@@ -3743,7 +3743,7 @@
       "key": "VIP-2",
       "title": "Retro Vinyl Portrait For Girls",
       "price": 200000,
-      "audience": "both",
+      "audience": "girls",
       "buttons": [
         {
           "key": "chatgpt",
@@ -3762,7 +3762,7 @@
         }
       ],
       "flow_id": "cd2678e69f5e",
-      "stage_token": "3b5852b068",
+      "stage_token": "573cbc820a",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
