@@ -3769,7 +3769,7 @@
     "676953423": {
       "type": "vip_edit",
       "mode": "edit",
-      "step": "buttons",
+      "step": "edit_price",
       "key": "VIP-5",
       "title": "Royal Crystal Princess",
       "price": 150000,
@@ -3792,7 +3792,7 @@
         }
       ],
       "flow_id": "6850c9dc3768",
-      "stage_token": "ec89ec033d",
+      "stage_token": "3783f7d8b7",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
