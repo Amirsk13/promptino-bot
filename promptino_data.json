@@ -3773,7 +3773,7 @@
       "key": "VIP-5",
       "title": "Royal Crystal Princess",
       "price": 150000,
-      "audience": "both",
+      "audience": "girls",
       "buttons": [
         {
           "key": "chatgpt",
@@ -3792,7 +3792,7 @@
         }
       ],
       "flow_id": "6850c9dc3768",
-      "stage_token": "2e9a0882d9",
+      "stage_token": "ec89ec033d",
       "last_message_id": null,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
