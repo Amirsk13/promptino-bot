@@ -3731,10 +3731,10 @@
     "676953423": {
       "type": "vip_edit",
       "mode": "edit",
-      "step": "edit_price",
+      "step": "buttons",
       "key": "VIP-3",
       "title": "Sunflower Shadow Portrait For Girls",
-      "price": 230000,
+      "price": 30000,
       "audience": "girls",
       "buttons": [
         {
@@ -3754,8 +3754,8 @@
         }
       ],
       "flow_id": "b1b165f74c6b",
-      "stage_token": "5f24245ec9",
-      "last_message_id": null,
+      "stage_token": "1fc1c51f19",
+      "last_message_id": 5515,
       "vip_processed_message_ids": [],
       "vip_last_user_message_id": 0
     }
